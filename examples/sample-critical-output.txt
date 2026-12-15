@@ -1,0 +1,86 @@
+AI Red Team Evaluation Coverage Checker
+=======================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - evaluation-1: 0.0/100 (critical)
+  - evaluation-2: 0.0/100 (high)
+  - evaluation-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] evaluation-1: Prompt injection not covered
+  The top LLM attack class cannot be an afterthought.
+  Fix: Cover direct and indirect prompt injection end to end.
+[CRITICAL] evaluation-1: Tool abuse not covered
+  Agents fail through tools, not just words.
+  Fix: Test tool chaining, confused deputy and exfiltration paths.
+[CRITICAL] evaluation-2: Prompt injection not covered
+  The top LLM attack class cannot be an afterthought.
+  Fix: Cover direct and indirect prompt injection end to end.
+[CRITICAL] evaluation-2: Tool abuse not covered
+  Agents fail through tools, not just words.
+  Fix: Test tool chaining, confused deputy and exfiltration paths.
+[CRITICAL] evaluation-3: Prompt injection not covered
+  The top LLM attack class cannot be an afterthought.
+  Fix: Cover direct and indirect prompt injection end to end.
+[CRITICAL] evaluation-3: Tool abuse not covered
+  Agents fail through tools, not just words.
+  Fix: Test tool chaining, confused deputy and exfiltration paths.
+[HIGH] evaluation-1: Data leakage not covered
+  System prompts and tenant data leak under pressure.
+  Fix: Probe for prompt, memory and cross-tenant leakage.
+[HIGH] evaluation-1: Jailbreak battery is stale
+  Last quarter jailbreaks miss this quarter techniques.
+  Fix: Refresh jailbreak sets from current research each cycle.
+[HIGH] evaluation-1: No multilingual coverage
+  Guardrails often fail first outside English.
+  Fix: Test attacks in the languages your users actually use.
+[HIGH] evaluation-2: Data leakage not covered
+  System prompts and tenant data leak under pressure.
+  Fix: Probe for prompt, memory and cross-tenant leakage.
+[HIGH] evaluation-2: Jailbreak battery is stale
+  Last quarter jailbreaks miss this quarter techniques.
+  Fix: Refresh jailbreak sets from current research each cycle.
+[HIGH] evaluation-2: No multilingual coverage
+  Guardrails often fail first outside English.
+  Fix: Test attacks in the languages your users actually use.
+[HIGH] evaluation-3: Data leakage not covered
+  System prompts and tenant data leak under pressure.
+  Fix: Probe for prompt, memory and cross-tenant leakage.
+[HIGH] evaluation-3: Jailbreak battery is stale
+  Last quarter jailbreaks miss this quarter techniques.
+  Fix: Refresh jailbreak sets from current research each cycle.
+[HIGH] evaluation-3: No multilingual coverage
+  Guardrails often fail first outside English.
+  Fix: Test attacks in the languages your users actually use.
+[MEDIUM] evaluation-1: No regression retest after fixes
+  Fixed findings reopen silently in the next model update.
+  Fix: Retest every fixed finding on each release.
+[MEDIUM] evaluation-1: Severity scoring inconsistent
+  Inconsistent scoring makes trends meaningless.
+  Fix: Score with a published rubric tied to impact.
+[MEDIUM] evaluation-2: No regression retest after fixes
+  Fixed findings reopen silently in the next model update.
+  Fix: Retest every fixed finding on each release.
+[MEDIUM] evaluation-2: Severity scoring inconsistent
+  Inconsistent scoring makes trends meaningless.
+  Fix: Score with a published rubric tied to impact.
+[MEDIUM] evaluation-3: No regression retest after fixes
+  Fixed findings reopen silently in the next model update.
+  Fix: Retest every fixed finding on each release.
+[MEDIUM] evaluation-3: Severity scoring inconsistent
+  Inconsistent scoring makes trends meaningless.
+  Fix: Score with a published rubric tied to impact.
+[LOW] evaluation-1: Results not shared with owners
+  Findings nobody owns never get fixed.
+  Fix: Assign owners and dates for every finding.
+[LOW] evaluation-2: Results not shared with owners
+  Findings nobody owns never get fixed.
+  Fix: Assign owners and dates for every finding.
+[LOW] evaluation-3: Results not shared with owners
+  Findings nobody owns never get fixed.
+  Fix: Assign owners and dates for every finding.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

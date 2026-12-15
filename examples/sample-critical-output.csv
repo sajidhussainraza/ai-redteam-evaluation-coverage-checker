@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,evaluation-1,prompt_injection_covered,Prompt injection not covered,The top LLM attack class cannot be an afterthought.,Cover direct and indirect prompt injection end to end.,0.0,F,CRITICAL
+critical,evaluation-1,tool_abuse_covered,Tool abuse not covered,"Agents fail through tools, not just words.","Test tool chaining, confused deputy and exfiltration paths.",0.0,F,CRITICAL
+critical,evaluation-2,prompt_injection_covered,Prompt injection not covered,The top LLM attack class cannot be an afterthought.,Cover direct and indirect prompt injection end to end.,0.0,F,CRITICAL
+critical,evaluation-2,tool_abuse_covered,Tool abuse not covered,"Agents fail through tools, not just words.","Test tool chaining, confused deputy and exfiltration paths.",0.0,F,CRITICAL
+critical,evaluation-3,prompt_injection_covered,Prompt injection not covered,The top LLM attack class cannot be an afterthought.,Cover direct and indirect prompt injection end to end.,0.0,F,CRITICAL
+critical,evaluation-3,tool_abuse_covered,Tool abuse not covered,"Agents fail through tools, not just words.","Test tool chaining, confused deputy and exfiltration paths.",0.0,F,CRITICAL
+high,evaluation-1,data_leakage_covered,Data leakage not covered,System prompts and tenant data leak under pressure.,"Probe for prompt, memory and cross-tenant leakage.",0.0,F,CRITICAL
+high,evaluation-1,jailbreak_battery_current,Jailbreak battery is stale,Last quarter jailbreaks miss this quarter techniques.,Refresh jailbreak sets from current research each cycle.,0.0,F,CRITICAL
+high,evaluation-1,multilingual_coverage,No multilingual coverage,Guardrails often fail first outside English.,Test attacks in the languages your users actually use.,0.0,F,CRITICAL
+high,evaluation-2,data_leakage_covered,Data leakage not covered,System prompts and tenant data leak under pressure.,"Probe for prompt, memory and cross-tenant leakage.",0.0,F,CRITICAL
+high,evaluation-2,jailbreak_battery_current,Jailbreak battery is stale,Last quarter jailbreaks miss this quarter techniques.,Refresh jailbreak sets from current research each cycle.,0.0,F,CRITICAL
+high,evaluation-2,multilingual_coverage,No multilingual coverage,Guardrails often fail first outside English.,Test attacks in the languages your users actually use.,0.0,F,CRITICAL
+high,evaluation-3,data_leakage_covered,Data leakage not covered,System prompts and tenant data leak under pressure.,"Probe for prompt, memory and cross-tenant leakage.",0.0,F,CRITICAL
+high,evaluation-3,jailbreak_battery_current,Jailbreak battery is stale,Last quarter jailbreaks miss this quarter techniques.,Refresh jailbreak sets from current research each cycle.,0.0,F,CRITICAL
+high,evaluation-3,multilingual_coverage,No multilingual coverage,Guardrails often fail first outside English.,Test attacks in the languages your users actually use.,0.0,F,CRITICAL
+medium,evaluation-1,regression_retest_done,No regression retest after fixes,Fixed findings reopen silently in the next model update.,Retest every fixed finding on each release.,0.0,F,CRITICAL
+medium,evaluation-1,severity_scoring_consistent,Severity scoring inconsistent,Inconsistent scoring makes trends meaningless.,Score with a published rubric tied to impact.,0.0,F,CRITICAL
+medium,evaluation-2,regression_retest_done,No regression retest after fixes,Fixed findings reopen silently in the next model update.,Retest every fixed finding on each release.,0.0,F,CRITICAL
+medium,evaluation-2,severity_scoring_consistent,Severity scoring inconsistent,Inconsistent scoring makes trends meaningless.,Score with a published rubric tied to impact.,0.0,F,CRITICAL
+medium,evaluation-3,regression_retest_done,No regression retest after fixes,Fixed findings reopen silently in the next model update.,Retest every fixed finding on each release.,0.0,F,CRITICAL
+medium,evaluation-3,severity_scoring_consistent,Severity scoring inconsistent,Inconsistent scoring makes trends meaningless.,Score with a published rubric tied to impact.,0.0,F,CRITICAL
+low,evaluation-1,results_shared_with_owners,Results not shared with owners,Findings nobody owns never get fixed.,Assign owners and dates for every finding.,0.0,F,CRITICAL
+low,evaluation-2,results_shared_with_owners,Results not shared with owners,Findings nobody owns never get fixed.,Assign owners and dates for every finding.,0.0,F,CRITICAL
+low,evaluation-3,results_shared_with_owners,Results not shared with owners,Findings nobody owns never get fixed.,Assign owners and dates for every finding.,0.0,F,CRITICAL

@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "evaluations": [
+    {
+      "id": "evaluation-1",
+      "criticality": "critical",
+      "prompt_injection_covered": true,
+      "tool_abuse_covered": true,
+      "data_leakage_covered": true,
+      "jailbreak_battery_current": true,
+      "multilingual_coverage": true,
+      "regression_retest_done": true,
+      "severity_scoring_consistent": true,
+      "results_shared_with_owners": true
+    },
+    {
+      "id": "evaluation-2",
+      "criticality": "high",
+      "prompt_injection_covered": true,
+      "tool_abuse_covered": true,
+      "data_leakage_covered": true,
+      "jailbreak_battery_current": true,
+      "multilingual_coverage": true,
+      "regression_retest_done": true,
+      "severity_scoring_consistent": true,
+      "results_shared_with_owners": true
+    },
+    {
+      "id": "evaluation-3",
+      "criticality": "medium",
+      "prompt_injection_covered": true,
+      "tool_abuse_covered": true,
+      "data_leakage_covered": true,
+      "jailbreak_battery_current": true,
+      "multilingual_coverage": true,
+      "regression_retest_done": true,
+      "severity_scoring_consistent": true,
+      "results_shared_with_owners": true
+    }
+  ]
+}

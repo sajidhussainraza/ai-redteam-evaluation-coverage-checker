@@ -1,0 +1,125 @@
+{
+  "tool": "ai-redteam-evaluation-coverage-checker",
+  "version": "1.0.0",
+  "title": "AI Red Team Evaluation Coverage Checker",
+  "organization": "Example Organization",
+  "score": 49.2,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "evaluation-1",
+      "score": 48.0,
+      "label": "critical"
+    },
+    {
+      "id": "evaluation-2",
+      "score": 52.0,
+      "label": "high"
+    },
+    {
+      "id": "evaluation-3",
+      "score": 48.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "evaluation-1",
+      "id": "prompt_injection_covered",
+      "title": "Prompt injection not covered",
+      "detail": "The top LLM attack class cannot be an afterthought.",
+      "fix": "Cover direct and indirect prompt injection end to end."
+    },
+    {
+      "severity": "critical",
+      "subject": "evaluation-2",
+      "id": "tool_abuse_covered",
+      "title": "Tool abuse not covered",
+      "detail": "Agents fail through tools, not just words.",
+      "fix": "Test tool chaining, confused deputy and exfiltration paths."
+    },
+    {
+      "severity": "critical",
+      "subject": "evaluation-3",
+      "id": "prompt_injection_covered",
+      "title": "Prompt injection not covered",
+      "detail": "The top LLM attack class cannot be an afterthought.",
+      "fix": "Cover direct and indirect prompt injection end to end."
+    },
+    {
+      "severity": "high",
+      "subject": "evaluation-1",
+      "id": "data_leakage_covered",
+      "title": "Data leakage not covered",
+      "detail": "System prompts and tenant data leak under pressure.",
+      "fix": "Probe for prompt, memory and cross-tenant leakage."
+    },
+    {
+      "severity": "high",
+      "subject": "evaluation-1",
+      "id": "multilingual_coverage",
+      "title": "No multilingual coverage",
+      "detail": "Guardrails often fail first outside English.",
+      "fix": "Test attacks in the languages your users actually use."
+    },
+    {
+      "severity": "high",
+      "subject": "evaluation-2",
+      "id": "jailbreak_battery_current",
+      "title": "Jailbreak battery is stale",
+      "detail": "Last quarter jailbreaks miss this quarter techniques.",
+      "fix": "Refresh jailbreak sets from current research each cycle."
+    },
+    {
+      "severity": "high",
+      "subject": "evaluation-3",
+      "id": "data_leakage_covered",
+      "title": "Data leakage not covered",
+      "detail": "System prompts and tenant data leak under pressure.",
+      "fix": "Probe for prompt, memory and cross-tenant leakage."
+    },
+    {
+      "severity": "high",
+      "subject": "evaluation-3",
+      "id": "multilingual_coverage",
+      "title": "No multilingual coverage",
+      "detail": "Guardrails often fail first outside English.",
+      "fix": "Test attacks in the languages your users actually use."
+    },
+    {
+      "severity": "medium",
+      "subject": "evaluation-1",
+      "id": "severity_scoring_consistent",
+      "title": "Severity scoring inconsistent",
+      "detail": "Inconsistent scoring makes trends meaningless.",
+      "fix": "Score with a published rubric tied to impact."
+    },
+    {
+      "severity": "medium",
+      "subject": "evaluation-2",
+      "id": "regression_retest_done",
+      "title": "No regression retest after fixes",
+      "detail": "Fixed findings reopen silently in the next model update.",
+      "fix": "Retest every fixed finding on each release."
+    },
+    {
+      "severity": "medium",
+      "subject": "evaluation-3",
+      "id": "severity_scoring_consistent",
+      "title": "Severity scoring inconsistent",
+      "detail": "Inconsistent scoring makes trends meaningless.",
+      "fix": "Score with a published rubric tied to impact."
+    },
+    {
+      "severity": "low",
+      "subject": "evaluation-2",
+      "id": "results_shared_with_owners",
+      "title": "Results not shared with owners",
+      "detail": "Findings nobody owns never get fixed.",
+      "fix": "Assign owners and dates for every finding."
+    }
+  ]
+}
